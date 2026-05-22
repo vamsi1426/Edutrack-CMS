@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
